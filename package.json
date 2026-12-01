@@ -12,6 +12,6 @@
     "earcut": "^3.2.4",
     "esbuild": "^0.28.2",
     "jszip": "^3.10.2",
-    "playwright": "^1.64.1"
+    "playwright": "^1.65.1"
   }
 }
